@@ -1,6 +1,3 @@
 # bambilproton
 
-Laman web Bam Bil Jual Proton. Laman statik: GitHub Pages terus menyiarkan fail dalam cabang `main`.
-
-- WhatsApp, TikTok dan pautan borang: `assets/js/tetapan.js`
-- Model, varian dan harga simpanan: `assets/js/data.js`
+Laman ini sudah berpindah ke https://bambil-proton.github.io/. Fail website ada dalam repo Bambil-Proton/bambil-proton.github.io.
